@@ -5,10 +5,11 @@
     "db:up": "docker compose up -d",
     "db:down": "docker compose down",
     "db:generate:migration": "drizzle-kit generate",
-    "db:migration": "drizzle-kit migrate",
+    "db:migrate": "drizzle-kit migrate",
     "db:studio": "drizzle-kit studio"
   },
   "dependencies": {
+    "better-auth": "^1.4.4",
     "dotenv": "^17.2.3",
     "drizzle-orm": "^0.44.7",
     "hono": "^4.10.7",
